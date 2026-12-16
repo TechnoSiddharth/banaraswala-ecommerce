@@ -104,6 +104,23 @@ banaraswala-ecommerce/
 └── README.md
 ```
 
+## Source Code & Confidentiality
+
+Banaraswala is a live commercial eCommerce platform.
+
+This repository serves as a technical case study
+showcasing the project's design, functionality,
+technology stack, and development experience.
+
+The complete production source code, proprietary
+business logic, database configurations, and payment
+integration credentials are not publicly available
+due to client confidentiality and security considerations.
+
+Relevant technical implementations can be discussed
+or demonstrated during an interview.
+
+
 ## 📝 Repository Note
 
 This repository serves as a technical case study and visual showcase of the Banaraswala eCommerce development project.
